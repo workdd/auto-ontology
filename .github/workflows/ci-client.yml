@@ -6,7 +6,7 @@ name: Client CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'ci-run/**']
   pull_request:
     branches: [main]
     paths:
